@@ -19,3 +19,7 @@ While pulling from a repo you might want to use `git pull --rebase` (that is act
 To enable [Reuse Recorded Resolution](https://git-scm.com/blog/2010/03/08/rerere.html) (rerere is a cool feature that enables git to memorize how you've solved the conflicts in the past and automatically do it in the future)
 
 `git config --global rerere.enabled true`
+
+ALIAS! ALIAS! ALIAS!
+
+`git config --global alias.s "status s"`
