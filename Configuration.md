@@ -29,3 +29,5 @@ After creating this alias you will be able to run `git s` to show status in sile
 To use more verbose, decorate and graph like log with `git lg` command
 
 `git config --global alias.lg "log --oneline --decorate --all --graph"`
+
+To share git config between the programmers you may use either Wiki page or dot file inside a repo
