@@ -15,3 +15,7 @@ If I want you to use the awesome VIM instead of boring nano I could use
 While pulling from a repo you might want to use `git pull --rebase` (that is actually best practice)
 
 `git config --global pull.rebase true`
+
+To enable [Reuse Recorded Resolution](https://git-scm.com/blog/2010/03/08/rerere.html) (rerere is a cool feature that enables git to memorize how you've solved the conflicts in the past and automatically do it in the future)
+
+'git config --global rerere.enabled true'
