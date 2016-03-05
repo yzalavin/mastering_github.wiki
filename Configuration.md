@@ -1,3 +1,4 @@
+###Basic
 There are three levels of config: local(this repo), global(all repos for the user) and system(all the users).
 
 Check your configs
@@ -20,7 +21,7 @@ To enable [Reuse Recorded Resolution](https://git-scm.com/blog/2010/03/08/rerere
 
 `git config --global rerere.enabled true`
 
-ALIAS! ALIAS! ALIAS!
+##ALIAS! ALIAS! ALIAS!
 
 After creating this alias you will be able to run `git s` to show status in silent (more compact to view) mode
 
