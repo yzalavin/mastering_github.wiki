@@ -22,4 +22,5 @@ To enable [Reuse Recorded Resolution](https://git-scm.com/blog/2010/03/08/rerere
 
 ALIAS! ALIAS! ALIAS!
 
+After creating this alias you will be able to run `git s` to show status in silent (more compact to view) mode
 `git config --global alias.s "status -s"`
