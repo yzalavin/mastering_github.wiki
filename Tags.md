@@ -14,4 +14,8 @@ Consider `v1.2.3`. The tag name may be split as 'major.minor.patch'.
 * minor is used to capture new user value functionality;
 * patch is used for bug fixes.
 
+###Deleting
+`git tag -d <tag>`
+`git push origin :refs/tags/<tag>`
+
 [More info](http://semver.org/) 
