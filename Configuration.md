@@ -22,4 +22,4 @@ To enable [Reuse Recorded Resolution](https://git-scm.com/blog/2010/03/08/rerere
 
 ALIAS! ALIAS! ALIAS!
 
-`git config --global alias.s "status s"`
+`git config --global alias.s "status -s"`
