@@ -2,7 +2,7 @@ When you have cloned from the repo and you are not mentioned as a collaborator y
 
 If you want to update your fork while the upstream fork is updated
 
-<!-- language: bash -->
+<!--  -->
 
      git remote add upstream <path to repo>
      git fetch upstream
