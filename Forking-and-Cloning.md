@@ -5,4 +5,4 @@ If you want to update your fork while the upstream fork is updated
 `git remote add upstream <path to repo>
 git fetch upstream
 git merge upstream/master master 
-git push origin master`  -  push them to your repo`
+git push origin master`
