@@ -1,4 +1,3 @@
-###Configuration
 There are three levels of config: local(this repo), global(all repos for the user) and system(all the users).
 
 Check your configs
