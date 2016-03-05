@@ -28,3 +28,6 @@ When you want to release to production, but do not want to affect master branch 
 * Manual QA
 * Long running releases
 * On demand hot fixes
+
+###The process of bug fixing for production releases
+Let you have `v1.0.0` and `v1.1.0`. Suppose you have found a bug in `v1.0.0`. The best practice will be to check out this commit, create a release branch from this commit and work on the bug fixing. 
