@@ -25,3 +25,7 @@ ALIAS! ALIAS! ALIAS!
 After creating this alias you will be able to run `git s` to show status in silent (more compact to view) mode
 
 `git config --global alias.s "status -s"`
+
+To use more verbose, decorate and graph like log with `git lg` command
+
+`git config --global alias.lg "log --oneline --decorate --all --graph"`
