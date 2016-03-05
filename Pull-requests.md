@@ -2,12 +2,10 @@ After creating of the pull request a code reviewer could comment on this pull re
 
 Key considerations while merging a pull request
 * interactively rebase to simplify history?
-
-* rebase to create linear history?
-* merge by fast-forward or recursive strategy?
-
 Never squash an entire branch. Instead squash commits that are no longer necessary.
-
+* rebase to create linear history?
+According to your preferences.
+* merge by fast-forward or recursive strategy?
 Recursive merge is generally better than fast-forward, since under fast-forward merge it is hard to trace what commit refers to what feature or branch. Moreover, after recursive merging you could revert the whole feature reverting just the merge commit.
 
 There are three types of comments on pull requests
