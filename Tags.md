@@ -13,3 +13,5 @@ Consider `v1.2.3`. The tag name may be split as 'major.minor.patch'.
 * major is used for substantial changes to an application (that are often break the compatibility); 
 * minor is used to capture new user value functionality;
 * patch is used for bug fixes.
+
+[More info](http://semver.org/) 
