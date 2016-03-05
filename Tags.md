@@ -16,6 +16,15 @@ Consider `v1.2.3`. The tag name may be split as 'major.minor.patch'.
 
 ###Deleting
 `git tag -d <tag>`
+
 `git push origin :refs/tags/<tag>`
 
-[More info](http://semver.org/) 
+[More info](http://semver.org/)
+
+###Release branches
+When you want to release to production, but do not want to affect master branch you should use release branches instead of tags. Since tags point to one commit it is more convenient to use release branches while making hot fixes.
+
+###Reasons to create release branches
+* Manual QA
+* Long running releases
+* On demand hot fixes
