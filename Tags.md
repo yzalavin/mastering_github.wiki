@@ -22,7 +22,7 @@ Consider `v1.2.3`. The tag name may be split as 'major.minor.patch'.
 [More info](http://semver.org/)
 
 ###Release branches
-When you want to release to production, but do not want to affect master branch you should use release branches instead of tags. Since tags point to one commit it is more convenient to use release branches while making hot fixes.
+When you want to release to production, but do not want to affect master branch you should use release branches instead of tags. Since tags point to one commit it is more convenient to use release branches while making hot fixes. Therefore, the format of branch names will contain only major and minor parts (e. g. rb1.3).
 
 ###Reasons to create release branches
 * Manual QA
