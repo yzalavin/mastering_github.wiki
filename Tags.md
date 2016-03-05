@@ -3,4 +3,5 @@ Every time you push to production (except you have a continuously delivering env
 
 ###Usage
 There are three different types of tags: lightweight, signed and annotated. In most occasions we will use annotated.
+
 `git tag -a v1.2.0 -m 'Awesome tag message'`
